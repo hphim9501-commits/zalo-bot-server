@@ -1,0 +1,14 @@
+[
+  {
+    "cmd": ".menu",
+    "reply": "DANH SÁCH LỆNH:\n• .menu - Xem hướng dẫn\n• .nhac - Nghe nhạc mới tại Orange Music VN\n• .info - Thông tin bản quyền"
+  },
+  {
+    "cmd": ".nhac",
+    "reply": "Nghe nhạc mới nhất tại kênh Orange Music VN!"
+  },
+  {
+    "cmd": ".info",
+    "reply": "© 2026 ByOrange Music VN - Hệ Thống Phát Hành & Bản Quyền Âm Nhạc."
+  }
+]
